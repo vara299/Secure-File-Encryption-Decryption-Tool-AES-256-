@@ -1,0 +1,3 @@
+[console_scripts]
+sfe-decrypt = secure_file_encryption.decrypt:main
+sfe-encrypt = secure_file_encryption.encrypt:main

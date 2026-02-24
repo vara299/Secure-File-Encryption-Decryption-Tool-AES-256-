@@ -1,0 +1,5 @@
+# runtime dependency
+cryptography
+
+# for development and testing, install extras or pytest separately:
+# pip install -e .[dev]  # installs pytest as well

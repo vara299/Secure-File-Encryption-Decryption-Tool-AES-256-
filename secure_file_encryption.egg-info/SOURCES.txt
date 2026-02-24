@@ -1,0 +1,15 @@
+LICENSE
+README.md
+pyproject.toml
+secure_file_encryption/__init__.py
+secure_file_encryption/core.py
+secure_file_encryption/decrypt.py
+secure_file_encryption/encrypt.py
+secure_file_encryption.egg-info/PKG-INFO
+secure_file_encryption.egg-info/SOURCES.txt
+secure_file_encryption.egg-info/dependency_links.txt
+secure_file_encryption.egg-info/entry_points.txt
+secure_file_encryption.egg-info/requires.txt
+secure_file_encryption.egg-info/top_level.txt
+tests/test_cli.py
+tests/test_core.py
